@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportSphere | Sports Management &amp; Ticket Booking</title>
+    <!-- Connect the CSS file to style the page -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ================= NAVIGATION BAR ================= -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#home" class="brand">
+                <span class="brand-icon" aria-hidden="true">&#9917;</span>
+                <span>Sport<span class="brand-accent">Sphere</span></span>
+            </a>
+
+            <!-- Mobile Menu Button (visible on smaller screens) -->
+            <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu"
+                aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Navigation Links -->
+            <ul id="nav-links" class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#management">Management</a></li>
+                <li>
+                    <a href="#bookings">
+                        My Bookings
+                        <span id="booking-count" class="badge">0</span>
+                    </a>
+                </li>
+                <li><a href="#admin">Admin</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ================= WELCOME / HERO SECTION ================= -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <span class="hero-pill">Live Leagues &bull; Stadium Operations &bull; Instant E-Tickets</span>
+                <h1>Experience Live Sports Like Never Before</h1>
+                <p class="hero-subtitle">
+                    Welcome to <strong>SportSphere</strong> — your all-in-one platform for professional
+                    sports event management and seamless stadium ticket booking across Cricket,
+                    Football, Kabaddi, Badminton, and Basketball.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#events" class="btn btn-primary">Explore Upcoming Events</a>
+                    <a href="#management" class="btn btn-outline">Sports Management Services</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>50+</strong>
+                        <span>Managed Tournaments</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>5</strong>
+                        <span>Major Sports Leagues</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>Instant</strong>
+                        <span>Demo Ticket Pass</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= UPCOMING EVENTS & TICKETS ================= -->
+        <section id="events" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">Live Matchday Tickets</p>
+                    <h2>Upcoming Sports Events</h2>
+                    <p class="section-desc">
+                        Choose a sport below and book your stadium pass in seconds.
+                    </p>
+                </div>
+
+                <!-- Sport Filter Buttons -->
+                <div class="filter-bar" role="group" aria-label="Filter events by sport">
+                    <button type="button" class="filter-btn active" data-filter="all">All Sports</button>
+                    <button type="button" class="filter-btn" data-filter="cricket">Cricket</button>
+                    <button type="button" class="filter-btn" data-filter="football">Football</button>
+                    <button type="button" class="filter-btn" data-filter="kabaddi">Kabaddi</button>
+                    <button type="button" class="filter-btn" data-filter="badminton">Badminton</button>
+                    <button type="button" class="filter-btn" data-filter="basketball">Basketball</button>
+                </div>
+
+                <!-- Event Cards Grid (3 events per sport with dates & timings) -->
+                <div id="events-grid" class="events-grid">
+                    <!-- ================= CRICKET (3 EVENTS) ================= -->
+                    <article class="event-card" data-sport="cricket">
+                        <div class="card-banner banner-cricket">
+                            <span class="sport-badge">Cricket</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127951;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Premier T20 Night Clash</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sat, 16 Jan 2027</span>
+                                <span>&#9200; 7:30 PM &ndash; 11:00 PM IST</span>
+                                <span>&#128205; Wankhede Stadium, Mumbai</span>
+                            </p>
+                            <p class="event-description">
+                                Watch top national strikers and express pace bowlers collide under the
+                                floodlights in a high-scoring 20-over thriller with live fan-zone entertainment.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;799</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Premier T20 Night Clash" data-sport="Cricket"
+                                    data-date="Sat, 16 Jan 2027 • 7:30 PM - 11:00 PM IST"
+                                    data-venue="Wankhede Stadium, Mumbai" data-price="799">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="cricket">
+                        <div class="card-banner banner-cricket">
+                            <span class="sport-badge">Cricket</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127951;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Champions ODI Series Opener</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Fri, 22 Jan 2027</span>
+                                <span>&#9200; 1:30 PM &ndash; 9:30 PM IST</span>
+                                <span>&#128205; M. Chinnaswamy Stadium, Bengaluru</span>
+                            </p>
+                            <p class="event-description">
+                                Day-night 50-over showdown featuring classic batting partnerships,
+                                tactical middle-overs spin duels, and an electric finish under lights.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;999</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Champions ODI Series Opener" data-sport="Cricket"
+                                    data-date="Fri, 22 Jan 2027 • 1:30 PM - 9:30 PM IST"
+                                    data-venue="M. Chinnaswamy Stadium, Bengaluru" data-price="999">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="cricket">
+                        <div class="card-banner banner-cricket">
+                            <span class="sport-badge">Cricket</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127951;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Legends T20 Eliminator</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Thu, 28 Jan 2027</span>
+                                <span>&#9200; 7:00 PM &ndash; 10:30 PM IST</span>
+                                <span>&#128205; Eden Gardens, Kolkata</span>
+                            </p>
+                            <p class="event-description">
+                                Knockout pressure in front of a roaring Kolkata crowd as two playoff
+                                contenders battle for a spot in the grand final.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;699</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Legends T20 Eliminator" data-sport="Cricket"
+                                    data-date="Thu, 28 Jan 2027 • 7:00 PM - 10:30 PM IST"
+                                    data-venue="Eden Gardens, Kolkata" data-price="699">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ================= FOOTBALL (3 EVENTS) ================= -->
+                    <article class="event-card" data-sport="football">
+                        <div class="card-banner banner-football">
+                            <span class="sport-badge">Football</span>
+                            <div class="sport-emoji" aria-hidden="true">&#9917;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Super League Derby Night</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sun, 31 Jan 2027</span>
+                                <span>&#9200; 8:00 PM &ndash; 10:00 PM IST</span>
+                                <span>&#128205; Kanteerava Stadium, Bengaluru</span>
+                            </p>
+                            <p class="event-description">
+                                Ninety minutes of non-stop tactical football, roaring supporter stands, and
+                                championship points on the line in the season's biggest club rivalry.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;599</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Super League Derby Night" data-sport="Football"
+                                    data-date="Sun, 31 Jan 2027 • 8:00 PM - 10:00 PM IST"
+                                    data-venue="Kanteerava Stadium, Bengaluru" data-price="599">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="football">
+                        <div class="card-banner banner-football">
+                            <span class="sport-badge">Football</span>
+                            <div class="sport-emoji" aria-hidden="true">&#9917;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>National Cup Quarterfinal</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Wed, 03 Feb 2027</span>
+                                <span>&#9200; 5:30 PM &ndash; 7:30 PM IST</span>
+                                <span>&#128205; Salt Lake Stadium, Kolkata</span>
+                            </p>
+                            <p class="event-description">
+                                Do-or-die cup knockout action featuring extra-time drama, fast wing play,
+                                and passionate tifos inside India's iconic football cauldron.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;499</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="National Cup Quarterfinal" data-sport="Football"
+                                    data-date="Wed, 03 Feb 2027 • 5:30 PM - 7:30 PM IST"
+                                    data-venue="Salt Lake Stadium, Kolkata" data-price="499">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="football">
+                        <div class="card-banner banner-football">
+                            <span class="sport-badge">Football</span>
+                            <div class="sport-emoji" aria-hidden="true">&#9917;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Coastal City FC vs Capital United</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sat, 06 Feb 2027</span>
+                                <span>&#9200; 7:30 PM &ndash; 9:30 PM IST</span>
+                                <span>&#128205; Jawaharlal Nehru Stadium, Kochi</span>
+                            </p>
+                            <p class="event-description">
+                                High-tempo weekend clash under the Kochi floodlights with end-to-end
+                                counterattacks and a sea of yellow fan energy.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;549</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Coastal City FC vs Capital United" data-sport="Football"
+                                    data-date="Sat, 06 Feb 2027 • 7:30 PM - 9:30 PM IST"
+                                    data-venue="Jawaharlal Nehru Stadium, Kochi" data-price="549">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ================= KABADDI (3 EVENTS) ================= -->
+                    <article class="event-card" data-sport="kabaddi">
+                        <div class="card-banner banner-kabaddi">
+                            <span class="sport-badge">Kabaddi</span>
+                            <div class="sport-emoji" aria-hidden="true">&#129340;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Pro Kabaddi Arena Showdown</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Tue, 09 Feb 2027</span>
+                                <span>&#9200; 7:00 PM &ndash; 8:30 PM IST</span>
+                                <span>&#128205; Thyagaraj Indoor Arena, Delhi</span>
+                            </p>
+                            <p class="event-description">
+                                Feel the raw intensity on the mat as elite raiders and iron-wall defenders
+                                battle for do-or-die points in an electric indoor arena atmosphere.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;399</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Pro Kabaddi Arena Showdown" data-sport="Kabaddi"
+                                    data-date="Tue, 09 Feb 2027 • 7:00 PM - 8:30 PM IST"
+                                    data-venue="Thyagaraj Indoor Arena, Delhi" data-price="399">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="kabaddi">
+                        <div class="card-banner banner-kabaddi">
+                            <span class="sport-badge">Kabaddi</span>
+                            <div class="sport-emoji" aria-hidden="true">&#129340;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Mat Masters Double-Header</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Fri, 12 Feb 2027</span>
+                                <span>&#9200; 8:00 PM &ndash; 9:30 PM IST</span>
+                                <span>&#128205; Gachibowli Indoor Arena, Hyderabad</span>
+                            </p>
+                            <p class="event-description">
+                                Non-stop super tackles, acrobatic bonus raids, and high-stakes tie-breakers
+                                under roaring Hyderabad indoor spotlights.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;449</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Mat Masters Double-Header" data-sport="Kabaddi"
+                                    data-date="Fri, 12 Feb 2027 • 8:00 PM - 9:30 PM IST"
+                                    data-venue="Gachibowli Indoor Arena, Hyderabad" data-price="449">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="kabaddi">
+                        <div class="card-banner banner-kabaddi">
+                            <span class="sport-badge">Kabaddi</span>
+                            <div class="sport-emoji" aria-hidden="true">&#129340;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Kabaddi Champions Qualifier</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Mon, 15 Feb 2027</span>
+                                <span>&#9200; 7:30 PM &ndash; 9:00 PM IST</span>
+                                <span>&#128205; Netaji Indoor Stadium, Kolkata</span>
+                            </p>
+                            <p class="event-description">
+                                Playoff qualifier heat where every all-out swings the scoreboard and
+                                top league raiders chase golden-raid glory.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;499</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Kabaddi Champions Qualifier" data-sport="Kabaddi"
+                                    data-date="Mon, 15 Feb 2027 • 7:30 PM - 9:00 PM IST"
+                                    data-venue="Netaji Indoor Stadium, Kolkata" data-price="499">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ================= BADMINTON (3 EVENTS) ================= -->
+                    <article class="event-card" data-sport="badminton">
+                        <div class="card-banner banner-badminton">
+                            <span class="sport-badge">Badminton</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127992;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>All-India Badminton Open Finals</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Thu, 18 Feb 2027</span>
+                                <span>&#9200; 6:30 PM &ndash; 9:30 PM IST</span>
+                                <span>&#128205; Gachibowli Indoor Stadium, Hyderabad</span>
+                            </p>
+                            <p class="event-description">
+                                Witness lightning-fast smashes, razor-sharp net rallies, and world-ranked
+                                singles and doubles stars competing for the championship crown.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;499</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="All-India Badminton Open Finals" data-sport="Badminton"
+                                    data-date="Thu, 18 Feb 2027 • 6:30 PM - 9:30 PM IST"
+                                    data-venue="Gachibowli Indoor Stadium, Hyderabad" data-price="499">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="badminton">
+                        <div class="card-banner banner-badminton">
+                            <span class="sport-badge">Badminton</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127992;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Super 500 Mixed Doubles Clash</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sun, 21 Feb 2027</span>
+                                <span>&#9200; 4:00 PM &ndash; 7:00 PM IST</span>
+                                <span>&#128205; KD Jadhav Indoor Hall, New Delhi</span>
+                            </p>
+                            <p class="event-description">
+                                Rapid-fire front-court interceptions and three-game marathons featuring
+                                top international mixed doubles pairings.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;449</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Super 500 Mixed Doubles Clash" data-sport="Badminton"
+                                    data-date="Sun, 21 Feb 2027 • 4:00 PM - 7:00 PM IST"
+                                    data-venue="KD Jadhav Indoor Hall, New Delhi" data-price="449">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="badminton">
+                        <div class="card-banner banner-badminton">
+                            <span class="sport-badge">Badminton</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127992;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Shuttle Masters Semifinal Night</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sat, 27 Feb 2027</span>
+                                <span>&#9200; 6:00 PM &ndash; 9:00 PM IST</span>
+                                <span>&#128205; Padukone-Dravid Centre, Bengaluru</span>
+                            </p>
+                            <p class="event-description">
+                                Prime-time semifinal court action with high-speed jump smashes and
+                                tight deuce finishes in Bengaluru.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;599</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Shuttle Masters Semifinal Night" data-sport="Badminton"
+                                    data-date="Sat, 27 Feb 2027 • 6:00 PM - 9:00 PM IST"
+                                    data-venue="Padukone-Dravid Centre, Bengaluru" data-price="599">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- ================= BASKETBALL (3 EVENTS) ================= -->
+                    <article class="event-card" data-sport="basketball">
+                        <div class="card-banner banner-basketball">
+                            <span class="sport-badge">Basketball</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127936;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>Pro Basketball Slam Night</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Tue, 02 Mar 2027</span>
+                                <span>&#9200; 7:30 PM &ndash; 9:45 PM IST</span>
+                                <span>&#128205; NSCI Dome, Mumbai</span>
+                            </p>
+                            <p class="event-description">
+                                High-flying dunks, clutch three-pointers, and court-side music energy as
+                                top franchise squads clash in an action-packed four-quarter showdown.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;549</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="Pro Basketball Slam Night" data-sport="Basketball"
+                                    data-date="Tue, 02 Mar 2027 • 7:30 PM - 9:45 PM IST" data-venue="NSCI Dome, Mumbai"
+                                    data-price="549">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="basketball">
+                        <div class="card-banner banner-basketball">
+                            <span class="sport-badge">Basketball</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127936;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>3x3 Street &amp; Arena Challenge</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Fri, 05 Mar 2027</span>
+                                <span>&#9200; 5:00 PM &ndash; 8:00 PM IST</span>
+                                <span>&#128205; JLN Indoor Stadium, Chennai</span>
+                            </p>
+                            <p class="event-description">
+                                Fast-paced 12-second shot-clock half-court battles with DJ sets,
+                                ankle-breaking crossovers, and buzzer-beater finishes.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;399</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="3x3 Street & Arena Challenge" data-sport="Basketball"
+                                    data-date="Fri, 05 Mar 2027 • 5:00 PM - 8:00 PM IST"
+                                    data-venue="JLN Indoor Stadium, Chennai" data-price="399">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="event-card" data-sport="basketball">
+                        <div class="card-banner banner-basketball">
+                            <span class="sport-badge">Basketball</span>
+                            <div class="sport-emoji" aria-hidden="true">&#127936;</div>
+                        </div>
+                        <div class="card-body">
+                            <h3>All-Star Dunk &amp; Three-Point Gala</h3>
+                            <p class="event-meta">
+                                <span>&#128197; Sun, 14 Mar 2027</span>
+                                <span>&#9200; 7:00 PM &ndash; 9:30 PM IST</span>
+                                <span>&#128205; Indira Gandhi Arena, New Delhi</span>
+                            </p>
+                            <p class="event-description">
+                                Showcase weekend featuring the Slam Dunk contest, Three-Point Shootout,
+                                and an exhibition All-Star match under lights.
+                            </p>
+                            <div class="card-footer">
+                                <div class="price-box">
+                                    <span class="price-label">Starting from</span>
+                                    <strong class="price-value">&#8377;649</strong>
+                                </div>
+                                <button type="button" class="btn btn-primary book-btn"
+                                    data-event="All-Star Dunk & Three-Point Gala" data-sport="Basketball"
+                                    data-date="Sun, 14 Mar 2027 • 7:00 PM - 9:30 PM IST"
+                                    data-venue="Indira Gandhi Arena, New Delhi" data-price="649">
+                                    Book Ticket
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= SPORTS MANAGEMENT SERVICES ================= -->
+        <section id="management" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">End-to-End Operations</p>
+                    <h2>Sports Management Solutions</h2>
+                    <p class="section-desc">
+                        Beyond ticketing, SportSphere powers leagues, clubs, and stadiums with modern operations.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon" aria-hidden="true">&#127942;</div>
+                        <h3>Tournament &amp; League Ops</h3>
+                        <p>
+                            Complete fixture scheduling, referee coordination, team registration, and live
+                            scoreboard operations for regional and national championships.
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" aria-hidden="true">&#127967;</div>
+                        <h3>Stadium &amp; Crowd Management</h3>
+                        <p>
+                            Smart gate entry, seating zone allocation, hospitality suites, and broadcast-ready
+                            venue setup for safe and memorable matchdays.
+                        </p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="service-icon" aria-hidden="true">&#127915;</div>
+                        <h3>Digital Ticketing &amp; Analytics</h3>
+                        <p>
+                            Real-time seat inventory, dynamic tier pricing, QR e-tickets, and fan attendance
+                            insights tailored for modern sports organizers.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= MY DEMO BOOKINGS SECTION ================= -->
+        <section id="bookings" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">Your Pass Wallet</p>
+                    <h2>My Demo Bookings</h2>
+                    <p class="section-desc">
+                        Tickets booked during this session appear here automatically.
+                    </p>
+                </div>
+
+                <div id="bookings-list" class="bookings-list">
+                    <div class="empty-bookings">
+                        No tickets booked yet. Click <strong>Book Ticket</strong> on any event above
+                        to try the demo booking!
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= ADMIN DASHBOARD (DEMO) ================= -->
+        <section id="admin" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-tag">Organizer Demo Panel &bull; Frontend Demonstration</p>
+                    <h2>Admin Dashboard</h2>
+                    <p class="section-desc">
+                        Add, edit, or delete sports events. Changes update the live event cards
+                        above and save to localStorage and the Flask SQLite database.
+                    </p>
+                </div>
+
+                <div class="admin-layout">
+                    <!-- Add / Edit Event Form -->
+                    <div class="admin-panel">
+                        <h3 id="admin-form-title">Add New Sports Event</h3>
+                        <form id="admin-event-form">
+                            <input type="hidden" id="admin-edit-id" />
+
+                            <div class="form-group">
+                                <label for="admin-event-name">Event Name</label>
+                                <input type="text" id="admin-event-name" placeholder="e.g. Champions T20 Night" required />
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="admin-event-sport">Sport Type</label>
+                                    <select id="admin-event-sport" required>
+                                        <option value="Cricket">Cricket</option>
+                                        <option value="Football">Football</option>
+                                        <option value="Kabaddi">Kabaddi</option>
+                                        <option value="Badminton">Badminton</option>
+                                        <option value="Basketball">Basketball</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="admin-event-price">Ticket Price (&#8377;)</label>
+                                    <input type="number" id="admin-event-price" min="50" step="1" placeholder="e.g. 699" required />
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="admin-event-date">Event Date</label>
+                                    <input type="text" id="admin-event-date" placeholder="e.g. Sat, 20 Mar 2027" required />
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="admin-event-timing">Timing</label>
+                                    <input type="text" id="admin-event-timing" placeholder="e.g. 7:30 PM - 10:30 PM IST" required />
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="admin-event-venue">Venue</label>
+                                <input type="text" id="admin-event-venue" placeholder="e.g. Wankhede Stadium, Mumbai" required />
+                            </div>
+
+                            <div class="form-group">
+                                <label for="admin-event-desc">Event Description</label>
+                                <textarea id="admin-event-desc" rows="3" placeholder="Short match description for fans..." required></textarea>
+                            </div>
+
+                            <div class="admin-form-actions">
+                                <button type="submit" id="admin-submit-btn" class="btn btn-primary">Add Event</button>
+                                <button type="button" id="admin-cancel-btn" class="btn btn-secondary" hidden>Cancel Edit</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Managed Events List -->
+                    <div class="admin-panel">
+                        <div class="admin-list-header">
+                            <h3>Manage Events <span id="admin-event-count" class="badge">15</span></h3>
+                            <button type="button" id="admin-reset-btn" class="btn-small-outline">Reset Defaults</button>
+                        </div>
+                        <div id="admin-events-list" class="admin-events-list"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <a href="#home" class="brand footer-brand">
+                    <span class="brand-icon" aria-hidden="true">&#9917;</span>
+                    <span>Sport<span class="brand-accent">Sphere</span></span>
+                </a>
+                <p class="footer-text">
+                    Professional sports management and stadium ticket booking platform for Cricket,
+                    Football, and Kabaddi fans.
+                </p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#events">Upcoming Events</a></li>
+                    <li><a href="#management">Management</a></li>
+                    <li><a href="#bookings">My Bookings</a></li>
+                    <li><a href="#admin">Admin Dashboard</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact &amp; Support</h4>
+                <p class="footer-text">Email: support@sportsphere.demo</p>
+                <p class="footer-text">Phone: +91 98765 43210</p>
+                <p class="footer-note">Demo project &mdash; no real payment is processed.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 SportSphere. Built for learning &amp; demo ticket booking.</p>
+        </div>
+    </footer>
+
+    <!-- ================= TICKET BOOKING MODAL ================= -->
+    <div id="booking-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-box">
+            <button type="button" id="close-modal" class="modal-close"
+                aria-label="Close booking window">&times;</button>
+
+            <!-- Booking Form View -->
+            <div id="booking-form-view">
+                <p class="modal-tag" id="modal-sport-badge">Cricket</p>
+                <h3 id="modal-title">Book Match Ticket</h3>
+                <p id="modal-event-details" class="modal-details"></p>
+
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="booking-event-name">Event Name</label>
+                        <input type="text" id="booking-event-name" readonly />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-name">Customer Name</label>
+                        <input type="text" id="customer-name" placeholder="e.g. Aarav Sharma" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Email Address</label>
+                        <input type="email" id="customer-email" placeholder="e.g. aarav@example.com" required />
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="seat-tier">Seat Category</label>
+                            <select id="seat-tier">
+                                <option value="0">Standard Stand (+&#8377;0)</option>
+                                <option value="300">Premium Pavilion (+&#8377;300)</option>
+                                <option value="700">VIP Hospitality (+&#8377;700)</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ticket-qty">Tickets</label>
+                            <input type="number" id="ticket-qty" min="1" max="6" value="1" required />
+                        </div>
+                    </div>
+
+                    <div class="total-bar">
+                        <span>Total Payable (Demo):</span>
+                        <strong id="total-price">&#8377;799</strong>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Confirm Demo Booking</button>
+                </form>
+            </div>
+
+            <!-- Booking Success View -->
+            <div id="booking-success-view" hidden>
+                <div class="success-icon" aria-hidden="true">&#10004;</div>
+                <h3>Booking Confirmed!</h3>
+                <p class="success-subtitle">Your demo stadium pass has been generated.</p>
+
+                <div id="ticket-summary" class="ticket-summary"></div>
+
+                <button type="button" id="done-btn" class="btn btn-primary btn-full">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Connect the JavaScript file at the end so HTML loads first -->
+    <script src="script.js"></script>
+</body>
+
+</html>

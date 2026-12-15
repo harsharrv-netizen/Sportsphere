@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071633"/>
+      <stop offset="55%" stop-color="#102a5c"/>
+      <stop offset="100%" stop-color="#0a2e22"/>
+    </linearGradient>
+    <radialGradient id="floodLeft" cx="20%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="rgba(147,197,253,0.85)"/>
+      <stop offset="35%" stop-color="rgba(59,130,246,0.28)"/>
+      <stop offset="100%" stop-color="rgba(59,130,246,0)"/>
+    </radialGradient>
+    <radialGradient id="floodRight" cx="80%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="rgba(147,197,253,0.85)"/>
+      <stop offset="35%" stop-color="rgba(59,130,246,0.28)"/>
+      <stop offset="100%" stop-color="rgba(59,130,246,0)"/>
+    </radialGradient>
+    <linearGradient id="turf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f5132"/>
+      <stop offset="50%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <radialGradient id="ballShade" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Night Stadium Sky -->
+  <rect width="1200" height="675" fill="url(#sky)"/>
+  <rect width="1200" height="675" fill="url(#floodLeft)"/>
+  <rect width="1200" height="675" fill="url(#floodRight)"/>
+
+  <!-- Stadium Bowl & Crowd Tier Silhouette -->
+  <path d="M0,330 Q600,250 1200,330 L1200,400 L0,400 Z" fill="#0b1d3d" opacity="0.9"/>
+  <path d="M0,355 Q600,285 1200,355 L1200,400 L0,400 Z" fill="#132d5e" opacity="0.65"/>
+
+  <!-- Floodlight Towers -->
+  <g fill="#dbeafe" opacity="0.95">
+    <rect x="205" y="75" width="70" height="26" rx="4"/>
+    <rect x="925" y="75" width="70" height="26" rx="4"/>
+  </g>
+  <polygon points="240,101 80,450 480,450" fill="rgba(191,219,254,0.09)"/>
+  <polygon points="960,101 720,450 1120,450" fill="rgba(191,219,254,0.09)"/>
+
+  <!-- Football Pitch Perspective -->
+  <polygon points="0,390 1200,390 1200,675 0,675" fill="url(#turf)"/>
+  <!-- Pitch Stripes -->
+  <g fill="rgba(255,255,255,0.05)">
+    <polygon points="150,390 300,390 220,675 0,675"/>
+    <polygon points="450,390 600,390 600,675 410,675"/>
+    <polygon points="750,390 900,390 990,675 790,675"/>
+    <polygon points="1050,390 1200,390 1200,675 1130,675"/>
+  </g>
+
+  <!-- Crisp White Field Markings -->
+  <g fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="4">
+    <line x1="0" y1="425" x2="1200" y2="425"/>
+    <ellipse cx="600" cy="520" rx="190" ry="62"/>
+    <line x1="600" y1="425" x2="600" y2="675"/>
+    <circle cx="600" cy="520" r="6" fill="rgba(255,255,255,0.75)"/>
+  </g>
+
+  <!-- Goal Post Silhouette in Distance -->
+  <g fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="4">
+    <rect x="515" y="345" width="170" height="55"/>
+    <line x1="515" y1="345" x2="535" y2="390" stroke-width="2" opacity="0.5"/>
+    <line x1="685" y1="345" x2="665" y2="390" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <!-- Spotlight Football in Foreground -->
+  <ellipse cx="830" cy="575" rx="78" ry="20" fill="rgba(0,0,0,0.45)"/>
+  <g transform="translate(830,505)">
+    <circle r="72" fill="url(#ballShade)" stroke="#1e293b" stroke-width="3"/>
+    <!-- Classic Pentagon Patches -->
+    <polygon points="0,-24 23,-7 14,20 -14,20 -23,-7" fill="#0f172a"/>
+    <polygon points="-46,-36 -25,-48 -18,-27 -34,-12 -52,-20" fill="#0f172a"/>
+    <polygon points="46,-36 52,-20 34,-12 18,-27 25,-48" fill="#0f172a"/>
+    <polygon points="-50,24 -32,14 -20,38 -36,54 -56,40" fill="#0f172a"/>
+    <polygon points="50,24 56,40 36,54 20,38 32,14" fill="#0f172a"/>
+    <g stroke="#334155" stroke-width="2.5">
+      <line x1="0" y1="-24" x2="0" y2="-70"/>
+      <line x1="23" y1="-7" x2="46" y2="-22"/>
+      <line x1="-23" y1="-7" x2="-46" y2="-22"/>
+      <line x1="14" y1="20" x2="32" y2="42"/>
+      <line x1="-14" y1="20" x2="-32" y2="42"/>
+    </g>
+  </g>
+</svg>
